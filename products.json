@@ -1,0 +1,5 @@
+[
+  {"name":"Кухня Модерна","image":"images/kitchen1.svg","price":"1200 лв"},
+  {"name":"Спалня Комфорт","image":"images/bedroom1.svg","price":"900 лв"},
+  {"name":"Гардероб Елегант","image":"images/wardrobe1.svg","price":"700 лв"}
+]
